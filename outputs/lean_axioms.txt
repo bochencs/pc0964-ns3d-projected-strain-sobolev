@@ -1,0 +1,9 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'Strain.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strain.circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strain.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strain.production' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strain.optimize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strain.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strain.fromStrain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strain.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
